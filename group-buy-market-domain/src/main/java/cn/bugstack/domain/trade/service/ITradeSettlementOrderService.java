@@ -10,5 +10,5 @@ import cn.bugstack.domain.trade.model.entity.TradePaySuccessEntity;
  * @since 2025-12-26 16:23
  **/
 public interface ITradeSettlementOrderService {
-    TradePaySettlementEntity settlementMarketPayOrder(TradePaySuccessEntity tradePaySuccessEntity);
+    TradePaySettlementEntity settlementMarketPayOrder(TradePaySuccessEntity tradePaySuccessEntity) throws Exception;
 }
