@@ -23,6 +23,9 @@ public class DCCService {
     @DCCValue("downgradeSwitch:0")
     private String downgradeSwitch;
 
+    @DCCValue("cacheSwitch:0")
+    private String cacheOpenSwitch;
+
     @DCCValue("cutRange:100")
     private String cutRange;
 
@@ -54,6 +57,12 @@ public class DCCService {
     public boolean isSCBlackIntercept(String source, String channel) {
         List<String> list = Arrays.asList(scBlacklist.split(Constants.SPLIT));
         return list.contains(source + channel);
+    }
+    /**
+     * 缓存开启开关，true为开启，1为关闭
+     */
+    public boolean isCacheOpenSwitch(){
+        return "0".equals(cacheOpenSwitch);
     }
 
 }
