@@ -167,6 +167,7 @@
                 <artifactId>group-buy-market-trigger</artifactId>
                 <version>1.0-SNAPSHOT</version>
             </dependency>
+
             <!-- 扳手工程，如果拉取失败。可以自己构建（下载后，用 idea 打开，点击 install） https://gitcode.net/KnowledgePlanet/ai-agent-station -->
             <dependency>
                 <groupId>cn.bugstack.wrench</groupId>
@@ -175,8 +176,15 @@
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
-        </dependencies>
 
+            <!-- 上报日志 ELK -->
+            <dependency>
+                <groupId>net.logstash.logback</groupId>
+                <artifactId>logstash-logback-encoder</artifactId>
+                <version>7.3</version>
+            </dependency>
+
+        </dependencies>
     </dependencyManagement>
 
     <build>
