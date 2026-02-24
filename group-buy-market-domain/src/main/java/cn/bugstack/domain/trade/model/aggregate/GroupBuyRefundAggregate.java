@@ -33,4 +33,17 @@ public class GroupBuyRefundAggregate {
         groupBuyRefundAggregate.setGroupBuyProgress(GroupBuyProgressVO.builder().lockCount(lockCount).build());
         return groupBuyRefundAggregate;
     }
+    public static GroupBuyRefundAggregate buildPaid2RefundAggregate(TradeRefundOrderEntity tradeRefundOrderEntity,
+                                                                    Integer lockCount,
+                                                                    Integer completeCount) {
+        GroupBuyRefundAggregate groupBuyRefundAggregate = new GroupBuyRefundAggregate();
+        groupBuyRefundAggregate.setTradeRefundOrderEntity(tradeRefundOrderEntity);
+        groupBuyRefundAggregate.setGroupBuyProgress(
+                GroupBuyProgressVO.builder()
+                        .lockCount(lockCount)
+                        .completeCount(completeCount)
+                        .build());
+
+        return groupBuyRefundAggregate;
+    }
 }

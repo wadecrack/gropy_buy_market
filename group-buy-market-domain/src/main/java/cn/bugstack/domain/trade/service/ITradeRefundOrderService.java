@@ -10,5 +10,5 @@ import cn.bugstack.domain.trade.model.entity.TradeRefundCommandEntity;
  * @since 2026-02-24 20:21
  **/
 public interface ITradeRefundOrderService {
-    TradeRefundBehaviorEntity refundOrder(TradeRefundCommandEntity tradeRefundCommandEntity);
+    TradeRefundBehaviorEntity refundOrder(TradeRefundCommandEntity tradeRefundCommandEntity) throws  Exception;
 }
